@@ -1,0 +1,394 @@
+{
+  "nodes": [
+    {
+      "id": "audioFile_1_1765559375643",
+      "type": "audioFile",
+      "position": {
+        "x": -816,
+        "y": 736
+      },
+      "data": {
+        "label": "Audio File",
+        "fileName": "audio.mp3",
+        "isPlaying": false,
+        "currentTime": 0,
+        "duration": 0
+      },
+      "measured": {
+        "width": 222,
+        "height": 251
+      },
+      "selected": true,
+      "dragging": false
+    },
+    {
+      "id": "frequencySplitter_2_1765559377810",
+      "type": "frequencySplitter",
+      "position": {
+        "x": -480,
+        "y": 720
+      },
+      "data": {
+        "label": "Frequency Splitter"
+      },
+      "measured": {
+        "width": 186,
+        "height": 200
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_4_1765559385978",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 464
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_5_1765559389286",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 640
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_6_1765559390104",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 832
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_7_1765559390899",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 1024
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "mathOp_4_1765559535848",
+      "type": "mathOp",
+      "position": {
+        "x": 288,
+        "y": 736
+      },
+      "data": {
+        "label": "Math",
+        "operation": "add",
+        "inputCount": 5
+      },
+      "measured": {
+        "width": 180,
+        "height": 180
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_1765559716754",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 1216
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "audioCondition_7_1765559807455",
+      "type": "audioCondition",
+      "position": {
+        "x": -480,
+        "y": 992
+      },
+      "data": {
+        "label": "Audio Conditions"
+      },
+      "measured": {
+        "width": 180,
+        "height": 212
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_8_1765559834173",
+      "type": "graph",
+      "position": {
+        "x": -64,
+        "y": 1408
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "graph_1765560062988",
+      "type": "graph",
+      "position": {
+        "x": 592,
+        "y": 736
+      },
+      "data": {
+        "label": "Graph"
+      },
+      "measured": {
+        "width": 220,
+        "height": 172
+      },
+      "selected": false,
+      "dragging": false
+    },
+    {
+      "id": "gridRenderer_17_1765560079954",
+      "type": "gridRenderer",
+      "position": {
+        "x": 288,
+        "y": 944
+      },
+      "data": {
+        "label": "Grid Renderer",
+        "gridSize": 128,
+        "showPreview": true
+      },
+      "measured": {
+        "width": 186,
+        "height": 394
+      },
+      "selected": false,
+      "dragging": false
+    }
+  ],
+  "edges": [
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "frequencySplitter_2_1765559377810",
+      "sourceHandle": "sub",
+      "target": "graph_4_1765559385978",
+      "targetHandle": "value",
+      "id": "xy-edge__frequencySplitter_2_1765559377810sub-graph_4_1765559385978value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "frequencySplitter_2_1765559377810",
+      "sourceHandle": "bass",
+      "target": "graph_5_1765559389286",
+      "targetHandle": "value",
+      "id": "xy-edge__frequencySplitter_2_1765559377810bass-graph_5_1765559389286value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "frequencySplitter_2_1765559377810",
+      "sourceHandle": "lowMid",
+      "target": "graph_6_1765559390104",
+      "targetHandle": "value",
+      "id": "xy-edge__frequencySplitter_2_1765559377810lowMid-graph_6_1765559390104value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "frequencySplitter_2_1765559377810",
+      "sourceHandle": "mid",
+      "target": "graph_7_1765559390899",
+      "targetHandle": "value",
+      "id": "xy-edge__frequencySplitter_2_1765559377810mid-graph_7_1765559390899value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "graph_4_1765559385978",
+      "sourceHandle": "output",
+      "target": "mathOp_4_1765559535848",
+      "targetHandle": "a",
+      "id": "xy-edge__graph_4_1765559385978output-mathOp_4_1765559535848a",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "graph_5_1765559389286",
+      "sourceHandle": "output",
+      "target": "mathOp_4_1765559535848",
+      "targetHandle": "b",
+      "id": "xy-edge__graph_5_1765559389286output-mathOp_4_1765559535848b",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "graph_6_1765559390104",
+      "sourceHandle": "output",
+      "target": "mathOp_4_1765559535848",
+      "targetHandle": "in-2",
+      "id": "xy-edge__graph_6_1765559390104output-mathOp_4_1765559535848in-2",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "graph_7_1765559390899",
+      "sourceHandle": "output",
+      "target": "mathOp_4_1765559535848",
+      "targetHandle": "in-3",
+      "id": "xy-edge__graph_7_1765559390899output-mathOp_4_1765559535848in-3",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "frequencySplitter_2_1765559377810",
+      "sourceHandle": "highMid",
+      "target": "graph_1765559716754",
+      "targetHandle": "value",
+      "id": "xy-edge__frequencySplitter_2_1765559377810highMid-graph_1765559716754value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "graph_1765559716754",
+      "sourceHandle": "output",
+      "target": "mathOp_4_1765559535848",
+      "targetHandle": "in-4",
+      "id": "xy-edge__graph_1765559716754output-mathOp_4_1765559535848in-4",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "audioCondition_7_1765559807455",
+      "sourceHandle": "isBeat",
+      "target": "graph_8_1765559834173",
+      "targetHandle": "value",
+      "id": "xy-edge__audioCondition_7_1765559807455isBeat-graph_8_1765559834173value",
+      "selected": false
+    },
+    {
+      "style": {
+        "strokeWidth": 2,
+        "stroke": "#00e5ff"
+      },
+      "animated": true,
+      "source": "mathOp_4_1765559535848",
+      "sourceHandle": "result",
+      "target": "graph_1765560062988",
+      "targetHandle": "value",
+      "id": "xy-edge__mathOp_4_1765559535848result-graph_1765560062988value"
+    }
+  ],
+  "renderer": {
+    "gridConfig": {
+      "size": 32,
+      "cellSize": 1,
+      "gap": 0.1,
+      "mappingMode": "center-outward",
+      "animationPreset": "pulse",
+      "animationSpeed": 1,
+      "baseColor": [
+        0.05,
+        0.05,
+        0.15
+      ],
+      "accentColor": [
+        0.4,
+        0.8,
+        1
+      ]
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,191 @@
+/* ============================================================================
+   Editor Styles
+   ============================================================================ */
+
+.editor-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  background: #0a0a0f;
+  overflow: hidden;
+}
+
+.editor-flow {
+  flex: 1;
+  position: relative;
+}
+
+/* React Flow overrides */
+.react-flow {
+  background: #0a0a0f !important;
+}
+
+.react-flow__edge-path {
+  stroke: #00e5ff !important;
+  filter: drop-shadow(0 0 4px rgba(0, 229, 255, 0.5));
+}
+
+.react-flow__edge.animated path {
+  stroke-dasharray: 5 5;
+  animation: dashdraw 0.5s linear infinite;
+}
+
+@keyframes dashdraw {
+  from {
+    stroke-dashoffset: 10;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.react-flow__connection-line {
+  stroke: #00e5ff !important;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 4px rgba(0, 229, 255, 0.5));
+}
+
+/* Controls */
+.editor-controls {
+  background: #12121a !important;
+  border: 1px solid #2a2a3a !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+}
+
+.editor-controls button {
+  background: #12121a !important;
+  border: none !important;
+  border-bottom: 1px solid #2a2a3a !important;
+  color: #808090 !important;
+  transition: all 0.2s ease !important;
+}
+
+.editor-controls button:hover {
+  background: #1a1a24 !important;
+  color: #00e5ff !important;
+}
+
+.editor-controls button:last-child {
+  border-bottom: none !important;
+}
+
+.editor-controls button svg {
+  fill: currentColor !important;
+}
+
+/* MiniMap */
+.editor-minimap {
+  background: #12121a !important;
+  border: 1px solid #2a2a3a !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+  overflow: hidden !important;
+}
+
+.react-flow__minimap-mask {
+  fill: rgba(10, 10, 15, 0.8) !important;
+}
+
+/* Empty state */
+.editor-empty-hint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.editor-empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.editor-empty-text {
+  font-size: 14px;
+  color: #808090;
+}
+
+/* Selection box */
+.react-flow__selection {
+  background: rgba(0, 229, 255, 0.1) !important;
+  border: 1px solid #00e5ff !important;
+}
+
+/* Handle connection validation */
+.react-flow__handle.connecting {
+  background: #00e5ff !important;
+}
+
+.react-flow__handle.valid {
+  background: #00ff88 !important;
+  box-shadow: 0 0 10px #00ff88 !important;
+}
+
+/* Node selection */
+.react-flow__node.selected .muon-node {
+  border-color: var(--accent-color, #00e5ff) !important;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.4),
+    0 0 20px color-mix(in srgb, var(--accent-color) 30%, transparent) !important;
+}
+
+/* Edge selection - make selected edges very visible */
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #ff00ff !important;
+  stroke-width: 3 !important;
+  filter: drop-shadow(0 0 8px rgba(255, 0, 255, 0.8)) !important;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #00ff88 !important;
+  filter: drop-shadow(0 0 6px rgba(0, 255, 136, 0.6)) !important;
+}
+
+/* Project Controls */
+.project-controls {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  background: #12121a;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #2a2a3a;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.project-controls input {
+  display: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .project-controls {
+    right: 12px;
+    left: 12px; /* Full width minus margins */
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  
+  .project-controls button {
+    flex: 1 1 auto; /* Grow to fill space */
+    font-size: 11px !important;
+    padding: 8px 12px !important;
+    min-width: 60px;
+    justify-content: center;
+  }
+  
+  /* FPS counter might need to be smaller or hidden if too crowded */
+  .project-controls > div { 
+     /* This targets the FPS component wrapper if it's a div */
+    font-size: 10px !important;
+    padding: 2px 4px !important;
+  }
+}
+

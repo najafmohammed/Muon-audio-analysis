@@ -1,0 +1,162 @@
+/* ============================================================================
+   Node Palette Styles
+   ============================================================================ */
+
+.node-palette {
+  width: 240px;
+  height: 100%;
+  background: linear-gradient(180deg, #12121a 0%, #0a0a0f 100%);
+  border-right: 1px solid #2a2a3a;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+  z-index: 100;
+}
+
+.node-palette-toggle {
+  display: none;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 90;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #00e5ff;
+  color: #000;
+  border: none;
+  font-weight: bold;
+  box-shadow: 0 4px 12px rgba(0, 229, 255, 0.4);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+
+.node-palette-close-mobile {
+  display: none;
+  background: none;
+  border: none;
+  color: #808090;
+  font-size: 18px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .node-palette {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    transform: translateX(-100%);
+    box-shadow: 4px 0 20px rgba(0,0,0,0.5);
+    width: 280px; /* Slightly wider on mobile for easy dragging */
+  }
+
+  .node-palette.open {
+    transform: translateX(0);
+  }
+
+  .node-palette-toggle {
+    display: flex;
+  }
+  
+  .node-palette-toggle.open {
+      display: none; /* Hide toggle when open, use close button instead */
+  }
+
+  .node-palette-close-mobile {
+    display: block;
+  }
+}
+
+.node-palette-header {
+  padding: 16px;
+  border-bottom: 1px solid #2a2a3a;
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.05) 0%, transparent 100%);
+}
+
+.node-palette-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e0e0e0;
+  letter-spacing: 0.05em;
+}
+
+.node-palette-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+.node-palette-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.node-palette-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.node-palette-content::-webkit-scrollbar-thumb {
+  background: #2a2a3a;
+  border-radius: 3px;
+}
+
+.node-palette-content::-webkit-scrollbar-thumb:hover {
+  background: #3a3a4a;
+}
+
+.node-palette-category {
+  margin-bottom: 16px;
+}
+
+.node-palette-category-header {
+  padding: 6px 8px;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--category-color, #808090);
+  border-left: 2px solid var(--category-color, #3a3a4a);
+  margin-bottom: 8px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--category-color) 10%, transparent) 0%, transparent 100%);
+}
+
+.node-palette-items {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.node-palette-item {
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #1a1a24 0%, #12121a 100%);
+  border: 1px solid #2a2a3a;
+  border-radius: 6px;
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+.node-palette-item:hover {
+  border-color: var(--category-color, #3a3a4a);
+  background: linear-gradient(135deg, #1f1f2a 0%, #16161f 100%);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--category-color) 20%, transparent);
+}
+
+.node-palette-item:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+}
+
+.node-palette-item-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #e0e0e0;
+  margin-bottom: 2px;
+}
+
+.node-palette-item-desc {
+  font-size: 10px;
+  color: #808090;
+  line-height: 1.4;
+}
